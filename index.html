@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Login Page -->
+    <div id="loginPage" class="page active">
+        <div class="login-container">
+            <div class="login-box">
+                <h1>Welcome Back</h1>
+                <p class="subtitle">Please login to continue</p>
+                
+                <form id="loginForm">
+                    <div class="input-group">
+                        <label for="username">Username</label>
+                        <input 
+                            type="text" 
+                            id="username" 
+                            placeholder="Enter your username"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password</label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Login</button>
+                    
+                    <p class="hint">Hint: Use any username and password to login</p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dashboard Page -->
+    <div id="dashboardPage" class="page">
+        <nav class="navbar">
+            <div class="nav-brand">MyPortal</div>
+            <ul class="nav-menu">
+                <li><a href="#" data-page="dashboard" class="nav-link active">Dashboard</a></li>
+                <li><a href="#" data-page="profile" class="nav-link">Profile</a></li>
+                <li><a href="#" data-page="settings" class="nav-link">Settings</a></li>
+                <li><a href="#" data-page="about" class="nav-link">About</a></li>
+            </ul>
+            <button id="logoutBtn" class="btn-logout">Logout</button>
+        </nav>
+
+        <div class="content-wrapper">
+            <!-- Dashboard Content -->
+            <div id="dashboardContent" class="content-section active">
+                <h1>Dashboard</h1>
+                <p class="welcome-text">Welcome, <span id="displayUsername"></span>!</p>
+                
+                <div class="card-grid">
+                    <div class="card">
+                        <div class="card-icon">📊</div>
+                        <h3>Analytics</h3>
+                        <p class="card-number">1,234</p>
+                        <p class="card-label">Total Views</p>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">👥</div>
+                        <h3>Users</h3>
+                        <p class="card-number">456</p>
+                        <p class="card-label">Active Users</p>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">📈</div>
+                        <h3>Growth</h3>
+                        <p class="card-number">+24%</p>
+                        <p class="card-label">This Month</p>
+                    </div>
+                    
+                    <div class="card">
+                        <div class="card-icon">💰</div>
+                        <h3>Revenue</h3>
+                        <p class="card-number">$12,345</p>
+                        <p class="card-label">Total Earnings</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Profile Content -->
+            <div id="profileContent" class="content-section">
+                <h1>Profile</h1>
+                <div class="profile-box">
+                    <div class="profile-avatar">👤</div>
+                    <h2 id="profileUsername"></h2>
+                    <p class="profile-email">user@example.com</p>
+                    
+                    <div class="profile-info">
+                        <div class="info-row">
+                            <span class="info-label">Member Since:</span>
+                            <span class="info-value" id="memberSince"></span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Last Login:</span>
+                            <span class="info-value" id="lastLogin"></span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Status:</span>
+                            <span class="info-value status-active">Active</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Settings Content -->
+            <div id="settingsContent" class="content-section">
+                <h1>Settings</h1>
+                <div class="settings-box">
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h3>Email Notifications</h3>
+                            <p>Receive email updates about your account</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h3>Dark Mode</h3>
+                            <p>Switch to dark theme</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    
+                    <div class="setting-item">
+                        <div class="setting-info">
+                            <h3>Two-Factor Authentication</h3>
+                            <p>Add an extra layer of security</p>
+                        </div>
+                        <label class="switch">
+                            <input type="checkbox">
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Content -->
+            <div id="aboutContent" class="content-section">
+                <h1>About</h1>
+                <div class="about-box">
+                    <h2>MyPortal App</h2>
+                    <p>Version 1.0.0</p>
+                    <p class="about-description">
+                        This is a demo portal application with login functionality, 
+                        multiple page navigation, and logout features. Built with HTML, 
+                        CSS, and JavaScript.
+                    </p>
+                    
+                    <div class="about-features">
+                        <h3>Features</h3>
+                        <ul>
+                            <li>Secure login system</li>
+                            <li>Multi-page navigation</li>
+                            <li>User profile management</li>
+                            <li>Settings configuration</li>
+                            <li>Responsive design</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
