@@ -36,9 +36,65 @@
                     </div>
                     
                     <button type="submit" class="btn-primary">Login</button>
-                    
-                    <p class="hint">Hint: Use any username and password to login</p>
                 </form>
+
+                <p class="toggle-text">Don't have an account? <a href="#" id="switchToSignUp" class="toggle-link">Sign up here</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign Up Page -->
+    <div id="signupPage" class="page">
+        <div class="login-container">
+            <div class="login-box">
+                <h1>Create Account</h1>
+                <p class="subtitle">Join MyPortal today</p>
+                
+                <form id="signupForm">
+                    <div class="input-group">
+                        <label for="signupUsername">Username</label>
+                        <input 
+                            type="text" 
+                            id="signupUsername" 
+                            placeholder="Choose a username"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="signupEmail">Email</label>
+                        <input 
+                            type="email" 
+                            id="signupEmail" 
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="signupPassword">Password</label>
+                        <input 
+                            type="password" 
+                            id="signupPassword" 
+                            placeholder="Create a password"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label for="signupConfirmPassword">Confirm Password</label>
+                        <input 
+                            type="password" 
+                            id="signupConfirmPassword" 
+                            placeholder="Confirm your password"
+                            required
+                        >
+                    </div>
+                    
+                    <button type="submit" class="btn-primary">Sign Up</button>
+                </form>
+
+                <p class="toggle-text">Already have an account? <a href="#" id="switchToLogin" class="toggle-link">Login here</a></p>
             </div>
         </div>
     </div>
@@ -63,28 +119,28 @@
                 <p class="welcome-text">Welcome, <span id="displayUsername"></span>!</p>
                 
                 <div class="card-grid">
-                    <div class="card">
+                    <div class="card" data-card="analytics">
                         <div class="card-icon">📊</div>
                         <h3>Analytics</h3>
                         <p class="card-number">1,234</p>
                         <p class="card-label">Total Views</p>
                     </div>
                     
-                    <div class="card">
+                    <div class="card" data-card="users">
                         <div class="card-icon">👥</div>
                         <h3>Users</h3>
                         <p class="card-number">456</p>
                         <p class="card-label">Active Users</p>
                     </div>
                     
-                    <div class="card">
+                    <div class="card" data-card="growth">
                         <div class="card-icon">📈</div>
                         <h3>Growth</h3>
                         <p class="card-number">+24%</p>
                         <p class="card-label">This Month</p>
                     </div>
                     
-                    <div class="card">
+                    <div class="card" data-card="revenue">
                         <div class="card-icon">💰</div>
                         <h3>Revenue</h3>
                         <p class="card-number">$12,345</p>
@@ -157,6 +213,163 @@
                 </div>
             </div>
 
+            <!-- Analytics Content -->
+            <div id="analyticsContent" class="content-section">
+                <div class="back-button">
+                    <a href="#" data-page="dashboard" class="back-link">← Back to Dashboard</a>
+                </div>
+                <h1>📊 Analytics</h1>
+                <div class="details-box">
+                    <h2>Detailed Analytics Report</h2>
+                    <div class="analytics-grid">
+                        <div class="metric-card">
+                            <h4>Page Views</h4>
+                            <p class="metric-value">1,234</p>
+                            <p class="metric-change">+12% from last month</p>
+                        </div>
+                        <div class="metric-card">
+                            <h4>Unique Visitors</h4>
+                            <p class="metric-value">892</p>
+                            <p class="metric-change">+8% from last month</p>
+                        </div>
+                        <div class="metric-card">
+                            <h4>Bounce Rate</h4>
+                            <p class="metric-value">32%</p>
+                            <p class="metric-change">-5% from last month</p>
+                        </div>
+                        <div class="metric-card">
+                            <h4>Avg. Session Time</h4>
+                            <p class="metric-value">5m 23s</p>
+                            <p class="metric-change">+45s from last month</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Users Content -->
+            <div id="usersContent" class="content-section">
+                <div class="back-button">
+                    <a href="#" data-page="dashboard" class="back-link">← Back to Dashboard</a>
+                </div>
+                <h1>👥 Users</h1>
+                <div class="details-box">
+                    <h2>Active Users Summary</h2>
+                    <div class="users-table">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>User ID</th>
+                                    <th>Username</th>
+                                    <th>Email</th>
+                                    <th>Status</th>
+                                    <th>Joined</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>001</td>
+                                    <td>john_doe</td>
+                                    <td>john@example.com</td>
+                                    <td><span class="status-badge active">Active</span></td>
+                                    <td>Jan 15, 2024</td>
+                                </tr>
+                                <tr>
+                                    <td>002</td>
+                                    <td>jane_smith</td>
+                                    <td>jane@example.com</td>
+                                    <td><span class="status-badge active">Active</span></td>
+                                    <td>Feb 20, 2024</td>
+                                </tr>
+                                <tr>
+                                    <td>003</td>
+                                    <td>mike_wilson</td>
+                                    <td>mike@example.com</td>
+                                    <td><span class="status-badge inactive">Inactive</span></td>
+                                    <td>Mar 10, 2024</td>
+                                </tr>
+                                <tr>
+                                    <td>004</td>
+                                    <td>sarah_jones</td>
+                                    <td>sarah@example.com</td>
+                                    <td><span class="status-badge active">Active</span></td>
+                                    <td>Apr 05, 2024</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Growth Content -->
+            <div id="growthContent" class="content-section">
+                <div class="back-button">
+                    <a href="#" data-page="dashboard" class="back-link">← Back to Dashboard</a>
+                </div>
+                <h1>📈 Growth</h1>
+                <div class="details-box">
+                    <h2>Growth Metrics - This Month</h2>
+                    <div class="growth-grid">
+                        <div class="growth-card">
+                            <h4>Revenue Growth</h4>
+                            <p class="growth-percentage">+24%</p>
+                            <p class="growth-details">$8,420 → $10,440</p>
+                        </div>
+                        <div class="growth-card">
+                            <h4>User Growth</h4>
+                            <p class="growth-percentage">+18%</p>
+                            <p class="growth-details">385 → 455 users</p>
+                        </div>
+                        <div class="growth-card">
+                            <h4>Engagement Growth</h4>
+                            <p class="growth-percentage">+31%</p>
+                            <p class="growth-details">1,120 → 1,467 interactions</p>
+                        </div>
+                        <div class="growth-card">
+                            <h4>Retention Rate</h4>
+                            <p class="growth-percentage">+7%</p>
+                            <p class="growth-details">78% → 85% retention</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Revenue Content -->
+            <div id="revenueContent" class="content-section">
+                <div class="back-button">
+                    <a href="#" data-page="dashboard" class="back-link">← Back to Dashboard</a>
+                </div>
+                <h1>💰 Revenue</h1>
+                <div class="details-box">
+                    <h2>Revenue Report - Total Earnings</h2>
+                    <div class="revenue-grid">
+                        <div class="revenue-card">
+                            <h4>This Month</h4>
+                            <p class="revenue-value">$12,345</p>
+                        </div>
+                        <div class="revenue-card">
+                            <h4>Last Month</h4>
+                            <p class="revenue-value">$10,200</p>
+                        </div>
+                        <div class="revenue-card">
+                            <h4>Year-to-Date</h4>
+                            <p class="revenue-value">$142,890</p>
+                        </div>
+                        <div class="revenue-card">
+                            <h4>Projected Annual</h4>
+                            <p class="revenue-value">$165,000</p>
+                        </div>
+                    </div>
+                    <div class="revenue-breakdown">
+                        <h3>Revenue Breakdown</h3>
+                        <ul>
+                            <li><strong>Product Sales:</strong> $7,200</li>
+                            <li><strong>Services:</strong> $3,500</li>
+                            <li><strong>Subscriptions:</strong> $1,645</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
             <!-- About Content -->
             <div id="aboutContent" class="content-section">
                 <h1>About</h1>
@@ -177,6 +390,7 @@
                             <li>User profile management</li>
                             <li>Settings configuration</li>
                             <li>Responsive design</li>
+                            <li>Interactive dashboard cards</li>
                         </ul>
                     </div>
                 </div>
